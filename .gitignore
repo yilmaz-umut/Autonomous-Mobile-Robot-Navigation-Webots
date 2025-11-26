@@ -1,0 +1,11 @@
+# Webots generated files
+*.bsg
+*.rpy.class
+*.exe
+*.o
+*.d
+*.dll
+*.dylib
+*.cache
+__pycache__/
+.DS_Store
